@@ -1,0 +1,47 @@
+/* Basic styles for Ck-web starter */
+:root {
+  --bg: #f9f9fb;
+  --text: #222;
+  --accent: #3b82f6;
+  --muted: #666;
+  --container: 960px;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 1rem;
+}
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e6e9ee;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+}
+.site-title { margin: 0; font-size: 1.125rem; }
+.site-title a { color: inherit; text-decoration: none; }
+.nav { list-style: none; display: flex; gap: 0.75rem; margin: 0; padding: 0; }
+.nav a { text-decoration: none; color: var(--muted); }
+button {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { opacity: 0.95; }
+.site-footer { padding: 1rem 0; text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 3rem; }
